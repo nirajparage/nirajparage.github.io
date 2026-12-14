@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name – UX Designer</title>
+<meta name="description" content="Portfolio of Your Name, a UX designer who researches, designs and tests digital products.">
+<meta property="og:title" content="Your Name – UX Designer">
+<meta property="og:description" content="Case studies in research, interaction design and usability testing.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✏️%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#F6F7F9;--surface:#fff;--ink:#15171C;--mute:#4F5562;--line:#D5D9E1;--accent:#2338D9;--on-accent:#fff;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--surface:#181B21;--ink:#ECEEF2;--mute:#A3A9B6;--line:#2A2F39;--accent:#93A5FF;--on-accent:#0B0D12;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 var(--sans);-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--accent);color:var(--on-accent);padding:.6rem 1rem;z-index:10}
+.skip:focus{top:1rem}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem 2rem;padding-top:1.25rem;padding-bottom:1.25rem}
+.brand{font:700 1.15rem var(--serif);color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
+nav a{color:var(--ink);text-decoration:none;padding:.3rem 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--line)}
+nav a[aria-current=page]{border-color:var(--accent)}
+main{padding:2rem 0 4rem;outline:none}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0 0 1rem;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,6vw,4rem);max-width:20ch}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin-top:3rem}
+h3{font-size:1.25rem}
+p,li{max-width:62ch}
+.lead{font-size:1.25rem;color:var(--mute);max-width:52ch}
+.notes{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:.6rem}
+.notes li{position:relative;padding:.55rem .9rem .55rem 2.2rem;background:var(--surface);border:1px solid var(--line);border-radius:.6rem .6rem .6rem 0;max-width:34rem;font-size:.98rem}
+.notes li::before{content:"";position:absolute;left:.85rem;top:1.05rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:.75rem 1.4rem;border-radius:.4rem;text-decoration:none;font-weight:600;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn.alt{background:none;color:var(--ink);border:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem 2rem;padding:1.6rem 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.row:last-child{border-bottom:1px solid var(--line)}
+@media (min-width:46rem){.row{grid-template-columns:14rem minmax(0,1fr)}}
+.row h3{margin:0;font-size:1.5rem}
+.row:hover h3,.row:focus-visible h3{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px}
+.row p{margin:.2rem 0 0;color:var(--mute)}
+.tag{color:var(--mute);font-size:.95rem}
+dl.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem 2rem;margin:2rem 0;padding:1.2rem 0;border-block:1px solid var(--line)}
+dl.facts dt{font-size:.9rem;color:var(--mute)}
+dl.facts dd{margin:0;font-weight:600}
+figure{margin:2rem 0}
+.ph{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;padding:1rem;color:var(--mute);background:repeating-linear-gradient(135deg,var(--surface) 0 14px,var(--bg) 14px 28px);border:1px dashed var(--mute);border-radius:.4rem}
+figcaption{font-size:.92rem;color:var(--mute);margin-top:.5rem}
+ol.steps{padding-left:1.2rem}
+ol.steps li{margin-bottom:.7rem}
+.outcomes{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem;list-style:none;padding:0}
+.outcomes li{border-left:4px solid var(--accent);padding-left:1rem;margin:0}
+.pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}
+.chips li{border:1px solid var(--line);background:var(--surface);padding:.25rem .8rem;border-radius:2rem;font-size:.95rem}
+.grid2{display:grid;gap:2rem;grid-template-columns:minmax(0,1fr)}
+@media (min-width:46rem){.grid2{grid-template-columns:1fr 1fr}}
+.tl{list-style:none;padding:0;border-left:2px solid var(--line);margin-left:.4rem}
+.tl li{padding:0 0 1.2rem 1.2rem;position:relative}
+.tl li::before{content:"";position:absolute;left:-.4rem;top:.6rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--accent)}
+label{display:block;font-weight:600;margin:1.1rem 0 .3rem}
+input,textarea{width:100%;max-width:36rem;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--mute);border-radius:.4rem;padding:.65rem .8rem}
+textarea{min-height:9rem}
+.status{min-height:1.6rem;margin-top:1rem;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+footer a{color:var(--ink)}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="wrap">
+<a class="brand" href="#home">Your Name</a>
+<nav aria-label="Main"><ul>
+<li><a href="#work" data-nav="work">Work</a></li>
+<li><a href="#about" data-nav="about">About</a></li>
+<li><a href="#contact" data-nav="contact">Contact</a></li>
+</ul></nav>
+</div></header>
+<main id="content" tabindex="-1"><div class="wrap" id="view"><noscript><p>This portfolio needs JavaScript to switch between pages. Please enable it, or email <a href="mailto:you@example.com">you@example.com</a>.</p></noscript></div></main>
+<footer><div class="wrap">
+<span>© 2026 Your Name</span>
+<span><a href="mailto:you@example.com">you@example.com</a> · <a href="https://www.linkedin.com/in/your-profile" rel="noopener">LinkedIn</a></span>
+</div></footer>
+<script>
+/* ===== EDIT THIS SECTION: your details and case studies ===== */
+var ME={name:"Your Name",role:"UX designer",email:"you@example.com",linkedin:"https://www.linkedin.com/in/your-profile",resume:"resume.pdf"};
+var CASES=[
+{id:"case-banking-app",title:"Making money transfers feel safe",tag:"Mobile banking · Research and interaction design",
+summary:"Redesigned the transfer flow of a banking app, cutting failed transfers by a third.",
+role:"Lead UX designer",team:"1 PM, 4 engineers, 1 researcher",time:"10 weeks",tools:"Figma, Maze, Miro",
+problem:"One in five first-time transfers failed or was abandoned. Support tickets showed people didn’t trust the confirmation screen and feared sending money to the wrong person.",
+process:["Interviewed 12 customers and reviewed 300 support tickets to find where trust broke down.","Mapped the current flow and found 7 screens, 3 of which asked for the same information.","Sketched and prototyped two flows, then tested both with 10 participants in Maze.","Shipped the shorter flow with a clearer review step that shows the recipient’s name and bank."],
+outcome:["31% fewer failed transfers","Task time down from 2:10 to 1:05","Transfer-related tickets down 22%"],
+learned:"Reassurance matters more than speed. People forgave extra seconds but not uncertainty."},
+{id:"case-clinic-booking",title:"Booking a clinic visit in three taps",tag:"Web app · Usability and accessibility",
+summary:"Simplified appointment booking for a clinic network and made it work with screen readers.",
+role:"UX designer",team:"2 designers, 3 engineers",time:"8 weeks",tools:"Figma, Lookback, axe DevTools",
+problem:"Older patients phoned the clinic instead of booking online. An audit found 14 accessibility failures and a calendar that few could operate by keyboard.",
+process:["Ran an accessibility audit against WCAG 2.2 AA and ranked each issue by severity.","Observed 8 patients aged 60 and over booking in a moderated test.","Replaced the date-picker grid with a simple list of available slots.","Retested with 6 participants, including 2 screen reader users."],
+outcome:["Online bookings up 48%","All critical accessibility issues fixed","Booking success rate of 94% in testing"],
+learned:"Designing for the hardest case, keyboard and screen reader use, made the flow better for everyone."},
+{id:"case-learning-dashboard",title:"Helping teachers read student data quickly",tag:"Dashboard · Information design",
+summary:"Turned a dense analytics table into a dashboard teachers could scan in under a minute.",
+role:"Product designer",team:"1 PM, 2 engineers",time:"12 weeks",tools:"Figma, FigJam, Hotjar",
+problem:"Teachers had 5 minutes between classes and the old dashboard showed 40 columns. Most never opened it.",
+process:["Shadowed 6 teachers through a school day to learn when they actually check data.","Card-sorted 40 metrics down to the 6 that drove a decision.","Prototyped a ‘who needs help today’ view and tested it in short 5-minute sessions.","Rolled out to 3 schools and tracked weekly use."],
+outcome:["Weekly active teachers up from 18% to 61%","Time to find a struggling student: under 40 seconds","Adopted by 3 more schools"],
+learned:"Design around the time people really have, not the time you wish they had."}
+];
+/* ===== END EDIT SECTION ===== */
+
+var view=document.getElementById("view"),main=document.getElementById("content"),first=true;
+function ph(label){return '<figure><div class="ph" role="img" aria-label="Placeholder for a screenshot">Add a screenshot here<br>('+label+')</div><figcaption>Write a caption that says what the viewer should notice.</figcaption></figure>'}
+function rows(){return CASES.map(function(c){return '<a class="row" href="#'+c.id+'"><div class="tag">'+c.tag+'</div><div><h3>'+c.title+'</h3><p>'+c.summary+'</p></div></a>'}).join("")}
+var PAGES={
+home:function(){return {t:ME.name+" – "+ME.role,h:'<h1>'+ME.name+' designs products people can figure out on their own.</h1><p class="lead">I’m a '+ME.role.toLowerCase()+' who researches, prototypes and tests until the confusing part is gone.</p><ul class="notes" aria-label="Highlights"><li>Cut a 7-screen transfer flow down to 4</li><li>Tested every redesign with real users</li><li>Designed for keyboards and screen readers from day one</li></ul><p style="margin-top:2rem"><a class="btn" href="#work">View my work</a> <a class="btn alt" href="#contact">Get in touch</a></p><h2>Selected work</h2>'+rows()}},
+work:function(){return {t:"Work – "+ME.name,h:'<h1>Work</h1><p class="lead">Three projects, each showing the problem, my role, how I worked and what changed.</p><div style="margin-top:2rem">'+rows()+'</div>'}},
+about:function(){return {t:"About – "+ME.name,h:'<h1>About</h1><p class="lead">I’m '+ME.name+', a '+ME.role.toLowerCase()+' with 4 years of experience in fintech, health and education products.</p><p>I start by watching how people really use a product, then I design the smallest change that solves the problem. I work closely with engineers and product managers so ideas ship, and I check every design against accessibility standards.</p><div class="grid2"><div><h2>Skills</h2><ul class="chips"><li>User research</li><li>Interaction design</li><li>Prototyping</li><li>Usability testing</li><li>Accessibility</li><li>Design systems</li></ul><h2>Tools</h2><ul class="chips"><li>Figma</li><li>FigJam</li><li>Maze</li><li>Miro</li><li>Notion</li></ul></div><div><h2>Experience</h2><ul class="tl"><li><strong>Senior UX Designer</strong>, Company Name<br><span class="tag">2024 to now</span></li><li><strong>UX Designer</strong>, Company Name<br><span class="tag">2022 to 2024</span></li><li><strong>Design Intern</strong>, Company Name<br><span class="tag">2021</span></li></ul><p><a href="'+ME.resume+'">Download my résumé (PDF)</a></p></div></div>'}},
+contact:function(){return {t:"Contact – "+ME.name,h:'<h1>Let’s talk</h1><p class="lead">I’m open to full-time roles and freelance projects. Send a message and I’ll reply within two days.</p><form id="f" novalidate><label for="n">Your name</label><input id="n" autocomplete="name" required><label for="m">Message</label><textarea id="m" required></textarea><p><button class="btn" type="submit">Send by email</button></p><p class="status" id="s" role="status"></p></form><p>Or write to <a href="mailto:'+ME.email+'">'+ME.email+'</a> or find me on <a href="'+ME.linkedin+'" rel="noopener">LinkedIn</a>.</p>'}}
+};
+function casePage(i){var c=CASES[i],nx=CASES[(i+1)%CASES.length],pv=CASES[(i+CASES.length-1)%CASES.length];
+return {t:c.title+" – "+ME.name,h:'<p class="tag"><a href="#work">Work</a> / '+c.tag+'</p><h1>'+c.title+'</h1><p class="lead">'+c.summary+'</p><dl class="facts"><div><dt>Role</dt><dd>'+c.role+'</dd></div><div><dt>Team</dt><dd>'+c.team+'</dd></div><div><dt>Timeline</dt><dd>'+c.time+'</dd></div><div><dt>Tools</dt><dd>'+c.tools+'</dd></div></dl>'+ph("images/"+c.id+"-1.webp")+'<h2>The problem</h2><p>'+c.problem+'</p><h2>What I did</h2><ol class="steps">'+c.process.map(function(s){return "<li>"+s+"</li>"}).join("")+'</ol>'+ph("images/"+c.id+"-2.webp")+'<h2>Results</h2><ul class="outcomes">'+c.outcome.map(function(s){return "<li><strong>"+s+"</strong></li>"}).join("")+'</ul><h2>What I learned</h2><p>'+c.learned+'</p><div class="pager"><a href="#'+pv.id+'">Previous: '+pv.title+'</a><a href="#'+nx.id+'">Next: '+nx.title+'</a></div>'}}
+function route(){
+var id=(location.hash.slice(1)||"home"),ci=CASES.findIndex(function(c){return c.id===id}),p;
+if(ci>-1)p=casePage(ci);else if(PAGES[id])p=PAGES[id]();else{id="home";p=PAGES.home()}
+view.innerHTML=p.h;document.title=p.t;
+var key=ci>-1?"work":id;
+document.querySelectorAll("[data-nav]").forEach(function(a){if(a.dataset.nav===key)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+var f=document.getElementById("f");
+if(f)f.addEventListener("submit",function(e){e.preventDefault();var n=document.getElementById("n").value.trim(),m=document.getElementById("m").value.trim(),s=document.getElementById("s");
+if(!n||!m){s.textContent="Please add your name and a message.";return}
+s.textContent="Opening your email app. If nothing opens, write to "+ME.email+" directly.";
+location.href="mailto:"+ME.email+"?subject="+encodeURIComponent("Portfolio message from "+n)+"&body="+encodeURIComponent(m)});
+if(!first){window.scrollTo(0,0);main.focus({preventScroll:true})}first=false}
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
